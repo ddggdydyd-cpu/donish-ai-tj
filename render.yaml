@@ -1,3 +1,20 @@
+# Exported from Render on 2026-12-03T07:14:02Z
+version: "1"
+services:
+- type: web
+  name: donish-ai-tj-
+  runtime: node
+  repo: https://github.com/ddggdydyd-cpu/donish-ai-tj
+  plan: free
+  envVars:
+  - key: NODE_ENV
+    sync: false
+  - key: GEMINI_API_KEY
+    sync: false
+  region: oregon
+  buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
+  startCommand: npm install && npm run build
+  autoDeployTrigger: commit
 services:
   - type: web
     name: donish-ai-pwa
