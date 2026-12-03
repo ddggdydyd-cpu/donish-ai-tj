@@ -15,7 +15,6 @@ services:
   buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
   startCommand: npm install && npm run build
   autoDeployTrigger: commit
-services:
   - type: web
     name: donish-ai-pwa
     runtime: node
